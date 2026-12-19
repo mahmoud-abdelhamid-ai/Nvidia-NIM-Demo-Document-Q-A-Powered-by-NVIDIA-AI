@@ -24,7 +24,7 @@ Ensure you have the following installed:
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/0Xuser100/Nvidia-NIM-Demo-Document-Q-A-Powered-by-NVIDIA-AI.git
+   git clone https://github.com/mahmoud-abdelhamid-ai/Nvidia-NIM-Demo-Document-Q-A-Powered-by-NVIDIA-AI.git
    cd  Nvidia-NIM-Demo-Document-Q-A-Powered-by-NVIDIA-AI
    ```
 2. Install dependencies:
